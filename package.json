@@ -2,6 +2,7 @@
   "name": "tree-sitter-hyprlang",
   "version": "3.1.0",
   "description": "hyprlang grammar for the tree-sitter parsing library",
+  "type": "module",
   "repository": "https://github.com/tree-sitter-grammars/tree-sitter-hyprlang",
   "license": "MIT",
   "author": {
@@ -26,15 +27,16 @@
     "*.wasm"
   ],
   "dependencies": {
-    "node-addon-api": "^8.3.1",
+    "node-addon-api": "^8.5.0",
     "node-gyp-build": "^4.8.4"
   },
   "devDependencies": {
     "prebuildify": "^6.0.1",
-    "tree-sitter-cli": "^0.25.3"
+    "tree-sitter": "^0.25.0",
+    "tree-sitter-cli": "^0.27.3"
   },
   "peerDependencies": {
-    "tree-sitter": "^0.22.4"
+    "tree-sitter": "^0.25.0"
   },
   "peerDependenciesMeta": {
     "tree-sitter": {

@@ -7,7 +7,7 @@
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
-module.exports = grammar({
+export default grammar({
   name: "hyprlang",
 
   extras: ($) => [/[ \t]/, $.comment],
